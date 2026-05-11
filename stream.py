@@ -7,7 +7,7 @@ import time
 app = Flask(__name__)
 
 def generate_frames():
-    with mss.MSS() as sct:
+    with mss.mss() as sct:
         monitor = sct.monitors[1]
         
         while True:
